@@ -7,7 +7,7 @@
 <br>
 
 <a href="https://sayan.codes"><img src="https://img.shields.io/badge/-sayan.codes-58a6ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/sayan-karmakar"><img src="https://img.shields.io/badge/-sayan--karmakar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/sayan-karmakar0908"><img src="https://img.shields.io/badge/-sayan--karmakar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:sayancodder731@gmail.com"><img src="https://img.shields.io/badge/-sayancodder731@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <a href="https://github.com/Sayan-dev731"><img src="https://img.shields.io/badge/-Sayan--dev731-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 
